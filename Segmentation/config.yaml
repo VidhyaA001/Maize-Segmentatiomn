@@ -1,0 +1,8 @@
+dataset:
+  image_size: 416
+  num_classes: 4
+training:
+  batch_size: 8
+  epochs: 100
+  learning_rate: 0.0001
+  seed: 42
