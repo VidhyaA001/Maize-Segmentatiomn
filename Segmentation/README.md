@@ -1,7 +1,7 @@
-# Maize Pest Semantic Segmentation using DeepLabV3+
+# Attention-Enhanced Multi-Scale DeepLabV3+ for Small Pest-Affected Region Segmentation and Severity Mapping in UAV Maize Imagery
 
 This repository provides reproducible code for the paper:
-"Semantic Segmentation of Pest Affected Regions in Maize Plants using DeepLabV3+"
+"Attention-Enhanced Multi-Scale DeepLabV3+ for Small Pest-Affected Region Segmentation and Severity Mapping in UAV Maize Imagery"
 
 ## Environment Setup
 
